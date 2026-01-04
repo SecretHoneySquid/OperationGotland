@@ -1,8 +1,8 @@
 [gd_scene load_steps=23 format=3 uid="uid://dmxov8p252mu0"]
 
-[ext_resource type="Texture2D" uid="uid://bgo7jt27pah6q" path="res://demo/assets/textures/Ground068_1K-JPG_Color.jpg" id="1_a0tk4"]
-[ext_resource type="Texture2D" uid="uid://chvj0mpwluf3k" path="res://demo/assets/textures/Ice002_1K-JPG_Color.jpg" id="2_r3fl7"]
-[ext_resource type="Texture2D" uid="uid://cw7uhmnusq31k" path="res://demo/assets/textures/Grass004_1K-JPG_Color.jpg" id="3_jka67"]
+[ext_resource type="Texture2D" uid="uid://bgo7jt27pah6q" path="res://assets/textures/Ground068_1K-JPG_Color.jpg" id="1_a0tk4"]
+[ext_resource type="Texture2D" uid="uid://chvj0mpwluf3k" path="res://assets/textures/Ice002_1K-JPG_Color.jpg" id="2_r3fl7"]
+[ext_resource type="Texture2D" uid="uid://cw7uhmnusq31k" path="res://assets/textures/Grass004_1K-JPG_Color.jpg" id="3_jka67"]
 
 [sub_resource type="Gradient" id="Gradient_i5arm"]
 offsets = PackedFloat32Array(0.2, 1)
@@ -159,7 +159,7 @@ texture_list = Array[Terrain3DTextureAsset]([SubResource("Terrain3DTextureAsset_
 [node name="Node3D" type="Node3D"]
 
 [node name="Terrain3D" type="Terrain3D" parent="."]
-data_directory = "res://terr"
+data_directory = "res://assets/terrain"
 material = SubResource("Terrain3DMaterial_4arys")
 assets = SubResource("Terrain3DAssets_lggff")
 top_level = true
