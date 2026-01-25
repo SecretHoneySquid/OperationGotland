@@ -33,14 +33,14 @@ _shader_parameters = {
 &"enable_macro_variation": true,
 &"enable_projection": true,
 &"flat_terrain_normals": false,
-&"macro_variation1": Color(1, 1, 1, 1),
-&"macro_variation2": Color(1, 1, 1, 1),
-&"macro_variation_slope": 0.333,
-&"mipmap_bias": 1.0,
+&"macro_variation1": Color(0.7, 0.82, 0.72, 1),
+&"macro_variation2": Color(1.0, 0.9, 0.82, 1),
+&"macro_variation_slope": 0.6,
+&"mipmap_bias": -0.25,
 &"noise1_angle": 0.0,
 &"noise1_offset": Vector2(0.5, 0.5),
-&"noise1_scale": 0.04,
-&"noise2_scale": 0.076,
+&"noise1_scale": 0.025,
+&"noise2_scale": 0.06,
 &"noise_texture": SubResource("NoiseTexture2D_jsk3o"),
 &"projection_threshold": 0.8
 }
@@ -80,9 +80,9 @@ image = SubResource("Image_i5arm")
 name = "Ground068_1K-JPG_Color"
 albedo_texture = ExtResource("1_a0tk4")
 normal_texture = SubResource("ImageTexture_wc5p8")
-uv_scale = 0.001
-detiling_rotation = 0.134
-detiling_shift = 0.097
+uv_scale = 0.0012
+detiling_rotation = 0.18
+detiling_shift = 0.14
 
 [sub_resource type="Image" id="Image_4arys"]
 data = {
@@ -104,9 +104,9 @@ normal_texture = SubResource("ImageTexture_6iypd")
 normal_depth = 0.476
 ao_strength = 0.443
 roughness = 0.902
-uv_scale = 0.132
-detiling_rotation = 0.033
-detiling_shift = 0.016
+uv_scale = 0.145
+detiling_rotation = 0.08
+detiling_shift = 0.06
 
 [sub_resource type="Image" id="Image_cdqbm"]
 data = {
@@ -148,7 +148,7 @@ name = "Grass004_1K-JPG_Color"
 id = 3
 albedo_texture = ExtResource("3_jka67")
 normal_texture = SubResource("ImageTexture_tcnuu")
-uv_scale = 0.326
+uv_scale = 0.35
 detiling_rotation = 1.0
 detiling_shift = 1.0
 
